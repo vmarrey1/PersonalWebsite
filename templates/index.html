@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Varun | Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+
+    <nav class="navbar">
+        <div class="logo">Varun</div>
+        <div class="nav-tabs">
+            <button class="tab-btn active" data-tab="about">About Me</button>
+            <button class="tab-btn" data-tab="projects">Projects</button>
+            <button class="tab-btn" data-tab="contact">Contact</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="about" class="tab-content active">
+            <h1 class="gradient-text">Hello, I'm Varun</h1>
+            <div class="about-card">
+                <p>I'm a passionate developer who loves building elegant solutions to complex problems. With expertise in full-stack development, I create applications that are both functional and beautiful.</p>
+                <p>When I'm not coding, you can find me exploring new technologies, contributing to open source, or learning something new.</p>
+                <div class="skills">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Flask</span>
+                    <span class="skill-tag">SQL</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="tab-content">
+            <h1 class="gradient-text">My Projects</h1>
+            <div class="projects-grid" id="projects-container"></div>
+        </section>
+
+        <section id="contact" class="tab-content">
+            <h1 class="gradient-text">Get In Touch</h1>
+            <div class="contact-card">
+                <div class="contact-info">
+                    <a href="mailto:varun_marrey@berkeley.edu" class="contact-item">
+                        <div class="contact-icon">✉</div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>varun_marrey@berkeley.edu</p>
+                        </div>
+                    </a>
+                    <a href="tel:+19083815067" class="contact-item">
+                        <div class="contact-icon">☎</div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>(908) 381-5067</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
